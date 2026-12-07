@@ -26,8 +26,8 @@
     .st::before { content:''; position:absolute; top:0; left:0; width:100%; height:3px; background:var(--primary); }
     .st.orange::before { background:var(--secondary); }
     .st.teal::before   { background:var(--teal); }
-    .st.green::before  { background:#27ae60; }
-    .st-lbl { font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); font-weight:600; margin-bottom:8px; }
+    .st.green::before  { background:#819eb4; }
+    .st-lbl { font-size:13px; letter-spacing:.5px; color:var(--muted); font-weight:600; margin-bottom:8px; }
     .st-val { font-family:'Manrope','Noto Sans Tamil',sans-serif; font-size:30px; color:var(--primary); font-weight:700; line-height:1; }
     .st-sub { font-size:12px; color:var(--muted); margin-top:4px; }
 
@@ -48,8 +48,8 @@
     #loginPanel h2 { font-size:20px; margin-bottom:6px; }
     #loginPanel .subtitle { font-size:13px; color:var(--muted); margin-bottom:24px; line-height:1.5; }
     .public-notice {
-      background:#f0fdf4; border:1px solid #bbf7d0; border-radius:8px;
-      padding:10px 14px; font-size:12px; color:#166534; margin-bottom:20px; line-height:1.5;
+      background:#e8efe9; border:1px solid var(--border); border-radius:8px;
+      padding:10px 14px; font-size:12px; color:var(--primary-dk); margin-bottom:20px; line-height:1.5;
     }
     .public-notice strong { display:block; margin-bottom:2px; }
 
@@ -71,10 +71,10 @@
 
     .user-bar {
       display:flex; align-items:center; justify-content:space-between;
-      background:#f0f9ff; border:1px solid #bae6fd; border-radius:8px;
+      background:#e8efe9; border:1px solid var(--border); border-radius:8px;
       padding:9px 14px; margin-bottom:20px; font-size:13px;
     }
-    .user-bar span { color:#0369a1; font-weight:600; }
+    .user-bar span { color:var(--primary-dk); font-weight:600; }
     .user-bar button {
       font-size:12px; color:#64748b; background:none; border:none;
       cursor:pointer; padding:0; text-decoration:underline;
@@ -88,13 +88,13 @@
     }
     .bag-input-wrap input[type=number] { padding-left:30px !important; }
 
-    .dot-yellow { background:#f59e0b; }
-    .dot-red    { background:#ef4444; }
-    .dot-blue   { background:#3b82f6; }
-    .dot-white  { background:#d1d5db; border:1px solid #9ca3af; }
+    .dot-yellow { background:#c5a15d; }
+    .dot-red    { background:#c77e74; }
+    .dot-blue   { background:#819eb4; }
+    .dot-white  { background:#929a95; border:1px solid #77817b; }
 
     .total-preview {
-      background:#f8fafc; border:1px solid var(--border); border-radius:8px;
+      background:#f3f0e7; border:1px solid var(--border); border-radius:8px;
       padding:10px 14px; margin-bottom:16px; display:flex; justify-content:space-between; align-items:center;
     }
     .total-preview span { font-size:12px; color:var(--muted); }
@@ -102,13 +102,13 @@
 
     /* ── SHARED FORM STYLES ──────────────────── */
     .form-group { margin-bottom:16px; }
-    label { display:block; font-size:11px; font-weight:700; letter-spacing:0.8px; text-transform:uppercase; color:var(--primary); margin-bottom:6px; }
+    label { display:block; font-size:13px; font-weight:700; letter-spacing:.2px; color:var(--primary-dk); margin-bottom:6px; }
     select, input[type=date], input[type=number], input[type=email], input[type=password] {
       width:100%; padding:10px 14px; border:1.5px solid var(--border); border-radius:var(--radius-sm);
-      font-family:'Manrope',sans-serif; font-size:14px; color:var(--primary); background:var(--cream);
+      font-family:'Manrope','Noto Sans Tamil',sans-serif; font-size:14px; color:var(--primary-dk); background:var(--cream);
       outline:none; transition:var(--transition); appearance:none; box-sizing:border-box;
     }
-    select:focus, input:focus { border-color:var(--primary); box-shadow:0 0 0 3px rgba(26,60,110,0.08); background:var(--white); }
+    select:focus, input:focus { border-color:var(--primary); box-shadow:0 0 0 3px rgba(93,121,109,0.14); background:var(--white); }
     select {
       background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%236b7280' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
       background-repeat:no-repeat; background-position:right 12px center; background-color:var(--cream); padding-right:36px;
@@ -121,8 +121,8 @@
     .btn-primary:hover { background:var(--primary-lt); transform:translateY(-1px); }
     .btn-primary:disabled { background:var(--muted); cursor:not-allowed; transform:none; }
     .status-msg { margin-top:12px; font-size:13px; font-weight:600; text-align:center; padding:8px 12px; border-radius:6px; min-height:20px; }
-    .status-msg.success { background:#d1fae5; color:#065f46; }
-    .status-msg.error   { background:#fee2e2; color:#991b1b; }
+    .status-msg.success { background:#e5eee7; color:#36584a; }
+    .status-msg.error   { background:#f7e7e3; color:#8c443a; }
 
     /* ── CHARTS ──────────────────────────────── */
     .charts-col { display:flex; flex-direction:column; gap:24px; }
@@ -144,19 +144,26 @@
     .table-card-header h3 { font-size:17px; }
     table { width:100%; border-collapse:collapse; }
     thead th {
-      background:#f9fafb; padding:11px 16px; font-size:11px; font-weight:700;
-      letter-spacing:1px; text-transform:uppercase; color:var(--muted);
+      background:#eeece4; padding:11px 16px; font-size:13px; font-weight:700;
+      letter-spacing:.2px; color:var(--muted);
       text-align:left; border-bottom:1px solid var(--border);
     }
-    tbody td { padding:11px 16px; font-size:13px; color:var(--primary); border-bottom:1px solid #f3f4f6; }
+    tbody td { padding:12px 16px; font-size:14px; color:var(--body-text); border-bottom:1px solid var(--border); }
     tbody tr:last-child td { border-bottom:none; }
-    tbody tr:hover { background:#f9fafb; }
+    tbody tr:hover { background:#f3f0e7; }
 
     /* ── BAG BADGES ──────────────────────────── */
-    .badge-y { background:#fef3c7; color:#92400e; padding:2px 7px; border-radius:4px; font-size:11px; font-weight:600; }
-    .badge-r { background:#fee2e2; color:#991b1b; padding:2px 7px; border-radius:4px; font-size:11px; font-weight:600; }
-    .badge-b { background:#dbeafe; color:#1e40af; padding:2px 7px; border-radius:4px; font-size:11px; font-weight:600; }
-    .badge-w { background:#f3f4f6; color:#374151; padding:2px 7px; border-radius:4px; font-size:11px; font-weight:600; border:1px solid #e5e7eb; }
+    .badge-y { background:#f3e9ce; color:#725a2a; padding:2px 7px; border-radius:4px; font-size:11px; font-weight:600; }
+    .badge-r { background:#f2dfdb; color:#854d44; padding:2px 7px; border-radius:4px; font-size:11px; font-weight:600; }
+    .badge-b { background:#e1e9ef; color:#49657b; padding:2px 7px; border-radius:4px; font-size:11px; font-weight:600; }
+    .badge-w { background:#e9ece8; color:#56615b; padding:2px 7px; border-radius:4px; font-size:11px; font-weight:600; border:1px solid #d9ded8; }
+    .analysis-table { min-width:760px; }
+    .analysis-table td { vertical-align:middle; }
+    .mix-bar { display:flex; height:12px; min-width:130px; overflow:hidden; border-radius:99px; background:#ebe8df; }
+    .mix-bar span { min-width:2px; }
+    .mix-y { background:#c5a15d; } .mix-r { background:#c77e74; }
+    .mix-w { background:#929a95; } .mix-b { background:#819eb4; }
+    .table-scroll { overflow-x:auto; }
 
     @media(max-width:1100px) {
       .main-grid { grid-template-columns:1fr; }
@@ -167,6 +174,7 @@
       .waste-body { padding:32px 20px 60px; }
       .stat-tiles { grid-template-columns:1fr 1fr; gap:12px; }
       .bag-grid { grid-template-columns:1fr 1fr; }
+      .charts-col > div[style*="grid-template-columns"] { grid-template-columns:1fr !important; }
     }
   </style>
 </head>
@@ -389,6 +397,13 @@
         <div class="chart-wrap tall"><canvas id="monthChart"></canvas></div>
       </div>
 
+      <div class="table-card">
+        <div class="table-card-header">
+          <div><h3 id="analysisTitle">Monthly Department Analysis</h3><p id="analysisSubtitle">Department-wise total weight, bag count and colour mix</p></div>
+        </div>
+        <div id="analysisWrap"><div class="loading-box"><div class="spinner"></div>Loading...</div></div>
+      </div>
+
       <!-- Row 3: Recent records table -->
       <div class="table-card">
         <div class="table-card-header">
@@ -425,6 +440,80 @@ const firebaseConfig = {
 firebase.initializeApp(firebaseConfig);
 const auth = firebase.auth();
 
+// Page-specific translations keep the waste page fully bilingual, including charts and tables.
+const UI_TEXT = {
+  en: {
+    hero: 'Biomedical Waste Dashboard', intro: 'Transparent tracking of biomedical waste generated at the hospital. Everyone can view this dashboard; staff sign-in is needed only to add records.',
+    stats: ['Total Weight Recorded','This Month','Total Bags','Highest Department'], sub: ['kilograms in all records','kilograms this month','bags collected','highest recorded weight'],
+    login: 'Staff Login', loginSub: 'For authorised hospital staff. The dashboard is public; sign in only to add a record.', noticeTitle: 'Public dashboard', notice: 'Charts and records are visible to everyone. Staff sign-in is needed only to add entries.',
+    email: 'Email address', password: 'Password', signIn: 'Sign In', signingIn: 'Signing in…', signOut: 'Sign out', entry: 'Add Waste Record', entrySub: 'Enter the daily biomedical waste weight for each bag colour.',
+    date: 'Date', ward: 'Ward / Department', selectWard: 'Select a ward or department', quantity: 'Waste weight by bag colour (kg)', bags: 'Total bags collected', total: 'Calculated total weight', submit: 'Save Record', saving: 'Saving…',
+    charts: ['Waste by Bag Colour','Departments by Waste Weight','Monthly Waste Trend'], chartSubs: ['Recorded weight by bag category (kg)','Highest recorded department totals (kg)','Total recorded biomedical waste by month (kg)'],
+    analysis: 'Monthly Department Analysis', analysisSub: 'Department-wise weight, bag count and bag-colour distribution', recent: 'Recent Records', records: 'records', noRows: 'No department-level monthly data is available.', noRecent: 'No records yet. Add the first record after staff sign-in.',
+    month: 'Month', department: 'Department', weight: 'Total weight', bagCount: 'Bags', mix: 'Bag-colour distribution', day: 'Date', yellow: 'Yellow', red: 'Red', blue: 'Blue', white: 'White', totalKg: 'Total kg',
+    loginError: 'Enter your email address and password.', choose: 'Choose a date and department.', weightError: 'Enter a weight for at least one bag colour.', saved: 'Record saved successfully.', loadError: 'Waste records could not be loaded.', connectError: 'Could not connect to the waste dashboard.',
+    authError: 'The email or password is incorrect.', saveError: 'The record could not be saved.', noAccount: 'No account was found for this email.', invalidEmail: 'Enter a valid email address.', tooMany: 'Too many attempts. Please try again later.', network: 'Connection problem. Check your internet connection.'
+  },
+  ta: {
+    hero: 'உயிரியல் மருத்துவக் கழிவு மேலாண்மை', intro: 'மருத்துவமனையில் உருவாகும் உயிரியல் மருத்துவக் கழிவுகளின் பதிவுகளை இங்கு அனைவரும் காணலாம். புதிய பதிவுகளைச் சேர்க்க அங்கீகரிக்கப்பட்ட பணியாளர்கள் உள்நுழைய வேண்டும்.',
+    stats: ['மொத்தமாகப் பதிவான எடை','இந்த மாதம்','மொத்தப் பைகள்','அதிகக் கழிவு பதிவான பிரிவு'], sub: ['அனைத்துப் பதிவுகளின் கிலோகிராம்','இந்த மாதப் பதிவின் கிலோகிராம்','சேகரிக்கப்பட்ட பைகள்','அதிக எடை பதிவான பிரிவு'],
+    login: 'பணியாளர் உள்நுழைவு', loginSub: 'அங்கீகரிக்கப்பட்ட மருத்துவமனைப் பணியாளர்களுக்கு மட்டும். புதிய பதிவுகளைச் சேர்க்க உள்நுழையவும்.', noticeTitle: 'பொதுப் பார்வை', notice: 'புள்ளிவிவரங்களையும் பதிவுகளையும் அனைவரும் காணலாம். புதிய பதிவைச் சேர்க்க மட்டும் பணியாளர் உள்நுழைவு தேவை.',
+    email: 'மின்னஞ்சல் முகவரி', password: 'கடவுச்சொல்', signIn: 'உள்நுழைக', signingIn: 'உள்நுழைகிறது…', signOut: 'வெளியேறு', entry: 'கழிவுப் பதிவைச் சேர்க்கவும்', entrySub: 'ஒவ்வொரு நிறப் பையிலும் உள்ள மருத்துவக் கழிவின் தினசரி எடையைப் பதிவு செய்யவும்.',
+    date: 'தேதி', ward: 'வார்டு / சிகிச்சைப் பிரிவு', selectWard: 'வார்டு அல்லது பிரிவைத் தேர்ந்தெடுக்கவும்', quantity: 'நிறப் பைகளின் கழிவு எடை (கிலோ)', bags: 'சேகரிக்கப்பட்ட பைகளின் எண்ணிக்கை', total: 'கணக்கிடப்பட்ட மொத்த எடை', submit: 'பதிவைச் சேமிக்கவும்', saving: 'சேமிக்கிறது…',
+    charts: ['பையின் நிறத்தின்படி கழிவு','பிரிவுகளின் கழிவு எடை','மாதாந்திரக் கழிவு அளவு'], chartSubs: ['ஒவ்வொரு வகைப் பையிலும் பதிவான எடை (கிலோ)','அதிகக் கழிவு பதிவான பிரிவுகள் (கிலோ)','மாதந்தோறும் பதிவான மருத்துவக் கழிவின் மொத்த எடை (கிலோ)'],
+    analysis: 'மாதாந்திரப் பிரிவு வாரியான ஆய்வு', analysisSub: 'பிரிவு வாரியான எடை, பைகளின் எண்ணிக்கை மற்றும் நிறப் பை விபரம்', recent: 'சமீபத்திய பதிவுகள்', records: 'பதிவுகள்', noRows: 'பிரிவு வாரியான மாதாந்திரத் தரவு இல்லை.', noRecent: 'இதுவரை பதிவுகள் இல்லை. பணியாளர் உள்நுழைவுக்குப் பிறகு முதல் பதிவைச் சேர்க்கவும்.',
+    month: 'மாதம்', department: 'பிரிவு', weight: 'மொத்த எடை', bagCount: 'பைகள்', mix: 'நிறப் பை விபரம்', day: 'தேதி', yellow: 'மஞ்சள்', red: 'சிவப்பு', blue: 'நீலம்', white: 'வெள்ளை', totalKg: 'மொத்த கிலோ',
+    loginError: 'மின்னஞ்சல் முகவரியையும் கடவுச்சொல்லையும் உள்ளிடவும்.', choose: 'தேதியையும் பிரிவையும் தேர்ந்தெடுக்கவும்.', weightError: 'குறைந்தது ஒரு நிறப் பைக்கான எடையை உள்ளிடவும்.', saved: 'பதிவு வெற்றிகரமாகச் சேமிக்கப்பட்டது.', loadError: 'கழிவுப் பதிவுகளைப் பெற முடியவில்லை.', connectError: 'கழிவு மேலாண்மைத் தரவுடன் இணைக்க முடியவில்லை.',
+    authError: 'மின்னஞ்சல் முகவரி அல்லது கடவுச்சொல் தவறாக உள்ளது.', saveError: 'பதிவைச் சேமிக்க முடியவில்லை.', noAccount: 'இந்த மின்னஞ்சலுக்கு கணக்கு இல்லை.', invalidEmail: 'சரியான மின்னஞ்சல் முகவரியை உள்ளிடவும்.', tooMany: 'பலமுறை முயற்சிக்கப்பட்டுள்ளது. சிறிது நேரம் கழித்து முயற்சிக்கவும்.', network: 'இணைப்பில் சிக்கல். இணைய இணைப்பைச் சரிபார்க்கவும்.'
+  }
+};
+const WARD_TAMIL = {
+  'AE':'அவசர சிகிச்சைப் பிரிவு','AN':'மயக்கவியல் பிரிவு','LABOUR':'பிரசவ அறை','BLOOD BANK':'இரத்த வங்கி','CASUALTY':'அவசர சிகிச்சைப் பிரிவு','IMCU':'இடைநிலை தீவிர சிகிச்சைப் பிரிவு','ICCU':'இதயத் தீவிர சிகிச்சைப் பிரிவு','SNCU':'பிறந்த குழந்தைகள் சிறப்புப் பிரிவு','PICU':'குழந்தைகள் தீவிர சிகிச்சைப் பிரிவு','FM':'தடயவியல் மருத்துவம்','FPO':'குடும்பக் கட்டுப்பாட்டுப் பிரிவு','LABORATORY':'ஆய்வகம்','FS1':'பெண்கள் அறுவைச் சிகிச்சைப் பிரிவு 1','FS2 & PP':'பெண்கள் அறுவைச் சிகிச்சைப் பிரிவு 2 மற்றும் மகப்பேற்றுக்குப் பிந்தைய பிரிவு','MS1':'ஆண்கள் மருத்துவப் பிரிவு 1','MS3 ANNEX':'ஆண்கள் மருத்துவப் பிரிவு 3 இணைப்புப் பிரிவு','MPO2':'ஆண்கள் வெளிநோயாளர் பிரிவு 2','AOT':'விபத்து அறுவைச் சிகிச்சைப் பிரிவு','BOT':'எலும்பியல் அறுவைச் சிகிச்சைப் பிரிவு','FS3':'பெண்கள் அறுவைச் சிகிச்சைப் பிரிவு 3','MORTUARY':'பிரேதப் பரிசோதனை அறை','MOP':'ஆண்கள் வெளிநோயாளர் பிரிவு','FOP':'பெண்கள் வெளிநோயாளர் பிரிவு','TB OP':'காசநோய் வெளிநோயாளர் பிரிவு','ART':'எச்.ஐ.வி. சிகிச்சைப் பிரிவு','ICTC':'ஆலோசனை மற்றும் பரிசோதனை மையம்','DIALYSIS':'சிறுநீரகச் சுத்திகரிப்புப் பிரிவு','HDU':'உயர் கண்காணிப்புப் பிரிவு','DRESSING':'காயத்துக்குக் கட்டுப் போடும் பிரிவு','NEPHRO':'சிறுநீரக மருத்துவப் பிரிவு','NCD':'தொற்றா நோய் பிரிவு','AE OT':'அவசர அறுவைச் சிகிச்சை அரங்கு','ONCOLOGY':'புற்றுநோய் சிகிச்சைப் பிரிவு','OLIRUMERODE':'ஒளிரும் ஈரோடு திட்டம்','PAY WD':'கட்டண வார்டு','CEMONC ICU':'தாய் மற்றும் குழந்தை தீவிர சிகிச்சைப் பிரிவு','CH OP':'குழந்தைகள் வெளிநோயாளர் பிரிவு','CEMONC OT':'தாய் மற்றும் குழந்தை அறுவைச் சிகிச்சை அரங்கு','PHARMACY':'மருந்தகம்','ORTHO OT':'எலும்பியல் அறுவைச் சிகிச்சை அரங்கு','MILK BANK':'தாய்ப்பால் வங்கி','MS2':'ஆண்கள் மருத்துவப் பிரிவு 2','MS3':'ஆண்கள் மருத்துவப் பிரிவு 3','MPO1':'ஆண்கள் வெளிநோயாளர் பிரிவு 1','ID & TB':'தொற்றுநோய் மற்றும் காசநோய்ப் பிரிவு','PSYCHIATRIC':'மனநல மருத்துவப் பிரிவு','EYE':'கண் மருத்துவப் பிரிவு','PN':'மகப்பேற்றுக்குப் பிந்தைய பிரிவு','MM1':'ஆண்கள் மருத்துவப் பிரிவு 1','MM2':'ஆண்கள் மருத்துவப் பிரிவு 2','CH WARD':'குழந்தைகள் வார்டு'
+};
+let currentLanguage = localStorage.getItem('gh_lang') === 'ta' ? 'ta' : 'en';
+let latestWasteData = null;
+const pageText = key => UI_TEXT[currentLanguage][key] || UI_TEXT.en[key] || key;
+const wardLabel = name => currentLanguage === 'ta' ? (WARD_TAMIL[name] || name) : name;
+const safeText = value => String(value == null ? '' : value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+function applyWasteLanguage() {
+  currentLanguage = localStorage.getItem('gh_lang') === 'ta' ? 'ta' : 'en';
+  const t = UI_TEXT[currentLanguage];
+  document.documentElement.lang = currentLanguage;
+  document.querySelector('.page-hero-breadcrumb').innerHTML = currentLanguage === 'ta' ? '<a href="/index.html">முகப்பு</a> › மருத்துவக் கழிவு மேலாண்மை' : '<a href="/index.html">Home</a> › Waste Dashboard';
+  document.querySelector('.page-hero h1').textContent = t.hero;
+  document.querySelector('.page-hero-inner > p').textContent = t.intro;
+  document.querySelectorAll('.st-lbl').forEach((el,i) => el.textContent = t.stats[i]);
+  document.querySelectorAll('.st-sub').forEach((el,i) => el.textContent = t.sub[i]);
+  document.querySelector('#loginPanel h2').textContent = t.login;
+  document.querySelector('#loginPanel .subtitle').textContent = t.loginSub;
+  document.querySelector('.public-notice').innerHTML = '<strong>📊 '+t.noticeTitle+'</strong>'+t.notice;
+  document.querySelector('#entryPanel h2').textContent = t.entry;
+  document.querySelector('#entryPanel .subtitle').textContent = t.entrySub;
+  document.querySelector('#entryPanel .user-bar button').textContent = t.signOut;
+  const labels=document.querySelectorAll('.form-group label');
+  [t.email,t.password,t.date,t.ward,t.bags].forEach((value,i)=>{if(labels[i])labels[i].textContent=value;});
+  document.querySelector('.bag-grid').previousElementSibling.textContent=t.quantity;
+  document.querySelector('.total-preview span').textContent=t.total;
+  updateTotal();
+  document.getElementById('loginBtn').textContent=t.signIn;
+  document.getElementById('submitBtn').textContent=t.submit;
+  document.getElementById('wardInput').options[0].textContent=t.selectWard;
+  Array.from(document.querySelectorAll('#wardInput option')).slice(1).forEach(option=>{
+    if(!option.dataset.canonicalWard){option.dataset.canonicalWard=option.value;option.value=option.dataset.canonicalWard;}
+    option.textContent=wardLabel(option.dataset.canonicalWard);
+  });
+  ['yellow','red','blue','white'].forEach(color=>document.getElementById(color+'Kg').placeholder=t[color]+' ('+(currentLanguage==='ta'?'கிலோ':'kg')+')');
+  document.getElementById('totalBags').placeholder=currentLanguage==='ta'?'எ.கா. 6':'e.g. 6';
+  const headers=document.querySelectorAll('.charts-col .chart-card-header');
+  t.charts.forEach((title,i)=>{if(headers[i]){headers[i].querySelector('h3').textContent=title;headers[i].querySelector('p').textContent=t.chartSubs[i];}});
+  document.querySelector('.bag-legend').innerHTML=['yellow','red','blue','white'].map((c,i)=>'<div class="bag-legend-item"><div class="bag-legend-dot" style="background:'+['#c5a15d','#c77e74','#819eb4','#929a95'][i]+'"></div>'+t[c]+'</div>').join('');
+  document.getElementById('analysisTitle').textContent=t.analysis;
+  document.getElementById('analysisSubtitle').textContent=t.analysisSub;
+  document.querySelectorAll('.table-card-header h3')[1].textContent=t.recent;
+  if(latestWasteData) renderDashboard(latestWasteData);
+}
+document.addEventListener('langchange', applyWasteLanguage);
+
 // ── Auth state listener ────────────────────────────────────────
 auth.onAuthStateChanged((user) => {
   if (user) {
@@ -444,11 +533,11 @@ async function doLogin() {
   const btn   = document.getElementById('loginBtn');
 
   if (!email || !pass) {
-    msg.textContent = '⚠️ Enter your email and password.';
+    msg.textContent = '⚠️ '+pageText('loginError');
     msg.className   = 'status-msg error';
     return;
   }
-  btn.disabled = true; btn.textContent = 'Signing in…';
+  btn.disabled = true; btn.textContent = UI_TEXT[currentLanguage].signingIn;
   msg.textContent = ''; msg.className = 'status-msg';
 
   try {
@@ -456,17 +545,17 @@ async function doLogin() {
     // onAuthStateChanged handles the UI switch
   } catch (e) {
     const friendly = {
-      'auth/user-not-found':     'No account found with this email.',
-      'auth/wrong-password':     'Incorrect password.',
-      'auth/invalid-email':      'Invalid email address.',
-      'auth/invalid-credential': 'Incorrect email or password.',
-      'auth/too-many-requests':  'Too many attempts. Try again later.',
-      'auth/network-request-failed': 'Network error. Check your connection.'
+      'auth/user-not-found': UI_TEXT[currentLanguage].noAccount,
+      'auth/wrong-password': UI_TEXT[currentLanguage].authError,
+      'auth/invalid-email': UI_TEXT[currentLanguage].invalidEmail,
+      'auth/invalid-credential': UI_TEXT[currentLanguage].authError,
+      'auth/too-many-requests': UI_TEXT[currentLanguage].tooMany,
+      'auth/network-request-failed': UI_TEXT[currentLanguage].network
     };
-    msg.textContent = '❌ ' + (friendly[e.code] || e.message);
+    msg.textContent = '❌ ' + (friendly[e.code] || UI_TEXT[currentLanguage].authError);
     msg.className   = 'status-msg error';
   } finally {
-    btn.disabled = false; btn.textContent = 'Sign In';
+    btn.disabled = false; btn.textContent = UI_TEXT[currentLanguage].signIn;
   }
 }
 
@@ -498,7 +587,8 @@ document.addEventListener('DOMContentLoaded', () => {
       if (e.key === 'Enter') doLogin();
     });
   });
-  document.getElementById('dateInput').value = new Date().toISOString().substring(0,10);
+  document.getElementById('dateInput').value = localDateString();
+  applyWasteLanguage();
   loadDashboard();
 });
 
@@ -508,7 +598,48 @@ function updateTotal() {
   const r  = parseFloat(document.getElementById('redKg').value)    || 0;
   const bl = parseFloat(document.getElementById('blueKg').value)   || 0;
   const w  = parseFloat(document.getElementById('whiteKg').value)  || 0;
-  document.getElementById('totalPreview').textContent = (y + r + bl + w).toFixed(3) + ' kg';
+  document.getElementById('totalPreview').textContent = (y + r + bl + w).toFixed(3) + (currentLanguage === 'ta' ? ' கிலோ' : ' kg');
+}
+
+function localDateString() {
+  const now = new Date();
+  return now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0')+'-'+String(now.getDate()).padStart(2,'0');
+}
+
+function translatedWard(name) {
+  return currentLanguage === 'ta' ? (WARD_TAMIL[name] || name || '—') : (name || '—');
+}
+
+function formatMonth(month) {
+  const parts = String(month).split('-');
+  const year = Number(parts[0]), index = Number(parts[1])-1;
+  if (currentLanguage !== 'ta') return new Intl.DateTimeFormat('en-IN',{month:'short',year:'numeric'}).format(new Date(year,index,1));
+  const names=['ஜனவரி','பிப்ரவரி','மார்ச்','ஏப்ரல்','மே','ஜூன்','ஜூலை','ஆகஸ்ட்','செப்டம்பர்','அக்டோபர்','நவம்பர்','டிசம்பர்'];
+  return names[index]+' '+year;
+}
+
+function formatWasteDate(date) {
+  const parts=String(date).split('-');
+  const year=Number(parts[0]), month=Number(parts[1])-1, day=Number(parts[2]);
+  if(!year || month<0 || !day) return safeText(date);
+  if(currentLanguage!=='ta') return new Intl.DateTimeFormat('en-IN',{day:'2-digit',month:'short',year:'numeric'}).format(new Date(year,month,day));
+  const tamilMonths=['ஜனவரி','பிப்ரவரி','மார்ச்','ஏப்ரல்','மே','ஜூன்','ஜூலை','ஆகஸ்ட்','செப்டம்பர்','அக்டோபர்','நவம்பர்','டிசம்பர்'];
+  return day.toLocaleString('ta-IN')+' '+tamilMonths[month]+' '+year.toLocaleString('ta-IN');
+}
+
+function renderDepartmentAnalysis(rows, language) {
+  const target=document.getElementById('analysisWrap');
+  if(!rows || !rows.length){target.innerHTML='<div class="loading-box">'+language.noRows+'</div>';return;}
+  const colors=['yellow','red','white','blue'];
+  const classes={yellow:'mix-y',red:'mix-r',white:'mix-w',blue:'mix-b'};
+  const ordered=[...rows].sort((a,b)=>b.month.localeCompare(a.month)||b.total_weight_kg-a.total_weight_kg);
+  const body=ordered.map(row=>{
+    const total=colors.reduce((sum,color)=>sum+Number(row[color+'_kg']||0),0)||1;
+    const segments=colors.map(color=>'<span class="'+classes[color]+'" style="width:'+Number(row[color+'_kg']||0)/total*100+'%" title="'+language[color]+': '+Number(row[color+'_kg']||0).toFixed(1)+' kg"></span>').join('');
+    const unit=currentLanguage==='ta'?'கிலோ':'kg';
+    return '<tr><td>'+safeText(formatMonth(row.month))+'</td><td><strong>'+safeText(translatedWard(row.ward))+'</strong></td><td>'+Number(row.total_weight_kg||0).toFixed(1)+' '+unit+'</td><td>'+Number(row.total_bags||0)+'</td><td><div class="mix-bar" aria-label="'+safeText(language.mix)+'">'+segments+'</div></td></tr>';
+  }).join('');
+  target.innerHTML='<div class="table-scroll"><table class="analysis-table"><thead><tr><th>'+language.month+'</th><th>'+language.department+'</th><th>'+language.weight+'</th><th>'+language.bagCount+'</th><th>'+language.mix+'</th></tr></thead><tbody>'+body+'</tbody></table></div>';
 }
 
 // ── Charts ─────────────────────────────────────────────────
@@ -525,9 +656,10 @@ async function loadDashboard() {
     const res  = await fetch('/waste');
     const data = await res.json();
     if (!res.ok || !data.success || !data.summary) {
-      const errMsg = data?.error || 'Server error. Check Firebase configuration.';
+      const errMsg = data?.error || UI_TEXT[currentLanguage].loadError;
       document.getElementById('tableWrap').innerHTML =
-        `<div class="loading-box" style="color:#991b1b">❌ ${errMsg}</div>`;
+      `<div class="loading-box" style="color:#8c443a">❌ ${errMsg}</div>`;
+      document.getElementById('analysisWrap').innerHTML = '<div class="loading-box">'+UI_TEXT[currentLanguage].loadError+'</div>';
       ['statTotal','statMonth','statBags','statTop'].forEach(id =>
         document.getElementById(id).textContent = '—');
       return;
@@ -536,17 +668,20 @@ async function loadDashboard() {
   } catch(e) {
     console.error(e);
     document.getElementById('tableWrap').innerHTML =
-      `<div class="loading-box" style="color:#991b1b">❌ Could not connect: ${e.message}</div>`;
+      `<div class="loading-box" style="color:#8c443a">❌ ${UI_TEXT[currentLanguage].connectError}</div>`;
+    document.getElementById('analysisWrap').innerHTML = '<div class="loading-box">'+UI_TEXT[currentLanguage].loadError+'</div>';
   }
 }
 
-function renderDashboard({ records, byBagColor, byMonth, byWard, summary }) {
+function renderDashboard({ records, byBagColor, byMonth, byWard, monthlyDepartments = [], summary }) {
+  latestWasteData = { records, byBagColor, byMonth, byWard, monthlyDepartments, summary };
+  const language = UI_TEXT[currentLanguage];
   // Stat tiles
   document.getElementById('statTotal').textContent = summary.totalKg.toFixed(1);
   document.getElementById('statMonth').textContent = summary.thisMonthKg.toFixed(1);
   document.getElementById('statBags').textContent  = summary.totalBags;
-  document.getElementById('statTop').textContent   = summary.topWard;
-  document.getElementById('recCount').textContent  = summary.count + ' records';
+  document.getElementById('statTop').textContent   = translatedWard(summary.topWard);
+  document.getElementById('recCount').textContent  = summary.count + ' ' + language.records;
 
   const mkChart = (id, cfg) => {
     const inst = Chart.getChart(id);
@@ -558,7 +693,7 @@ function renderDashboard({ records, byBagColor, byMonth, byWard, summary }) {
   bagInst = mkChart('bagChart', {
     type: 'doughnut',
     data: {
-      labels: ['Yellow', 'Red', 'Blue', 'White'],
+      labels: [language.yellow, language.red, language.blue, language.white],
       datasets: [{
         data: [
           byBagColor.yellow || 0,
@@ -566,7 +701,7 @@ function renderDashboard({ records, byBagColor, byMonth, byWard, summary }) {
           byBagColor.blue   || 0,
           byBagColor.white  || 0
         ],
-        backgroundColor: ['#f59e0b','#ef4444','#3b82f6','#d1d5db'],
+        backgroundColor: ['#c5a15d','#c77e74','#819eb4','#929a95'],
         borderWidth: 2,
         borderColor: '#fff'
       }]
@@ -579,72 +714,78 @@ function renderDashboard({ records, byBagColor, byMonth, byWard, summary }) {
   });
 
   // Top wards bar (show top 15 only to keep chart readable)
-  const wardEntries = Object.entries(byWard).slice(0, 15);
+  const wardEntries = Object.entries(byWard).slice(0, 10);
   wardInst = mkChart('wardChart', {
     type: 'bar',
     data: {
-      labels: wardEntries.map(e => e[0]),
+      labels: wardEntries.map(e => translatedWard(e[0])),
       datasets: [{
         data: wardEntries.map(e => e[1]),
-        backgroundColor: WARD_COLORS,
-        borderRadius: 4
+        backgroundColor: '#5d796d',
+        borderRadius: 8
       }]
     },
     options: {
       indexAxis: 'y', responsive: true, maintainAspectRatio: false,
       plugins: { legend: { display: false } },
       scales: {
-        x: { beginAtZero:true, grid:{ color:'#f0f0f0' }, ticks:{ font:{ family:'Manrope', size:10 } } },
-        y: { grid:{ display:false }, ticks:{ font:{ family:'Manrope', size:10 } } }
+        x: { beginAtZero:true, grid:{ color:'#e2dbce' }, ticks:{ font:{ family:'Manrope', size:10 }, color:'#626e68' } },
+        y: { grid:{ display:false }, ticks:{ font:{ family:"'Manrope','Noto Sans Tamil',sans-serif", size:10 }, color:'#3d4843' } }
       }
     }
   });
 
   // Monthly trend
   monthInst = mkChart('monthChart', {
-    type: 'bar',
+    type: 'line',
     data: {
-      labels: Object.keys(byMonth),
+      labels: Object.keys(byMonth).sort().map(formatMonth),
       datasets: [{
-        label: 'Total kg',
-        data: Object.values(byMonth),
-        backgroundColor: '#1a3c6e',
-        borderRadius: 6
+        label: language.totalKg,
+        data: Object.keys(byMonth).sort().map(month => byMonth[month]),
+        borderColor: '#49675b',
+        backgroundColor: 'rgba(93,121,109,.12)',
+        fill: true,
+        tension: .28,
+        pointRadius: 3,
+        pointBackgroundColor: '#49675b'
       }]
     },
     options: {
       responsive: true, maintainAspectRatio: false,
       plugins: { legend: { display: false } },
       scales: {
-        y: { beginAtZero:true, grid:{ color:'#f0f0f0' }, ticks:{ font:{ family:'Manrope' } } },
-        x: { grid:{ display:false }, ticks:{ font:{ family:'Manrope' } } }
+        y: { beginAtZero:true, grid:{ color:'#e2dbce' }, ticks:{ font:{ family:"'Manrope','Noto Sans Tamil',sans-serif" }, color:'#626e68' } },
+        x: { grid:{ display:false }, ticks:{ font:{ family:"'Manrope','Noto Sans Tamil',sans-serif" }, color:'#626e68' } }
       }
     }
   });
 
+  renderDepartmentAnalysis(monthlyDepartments, language);
+
   // Recent records table
   const recent = [...records].reverse().slice(0, 15);
   document.getElementById('tableWrap').innerHTML = recent.length === 0
-    ? '<div class="loading-box">No entries yet. Submit the first one!</div>'
+    ? '<div class="loading-box">' + language.noRecent + '</div>'
     : `<div style="overflow-x:auto">
         <table>
           <thead>
             <tr>
-              <th>Date</th>
-              <th>Ward</th>
-              <th>Yellow</th>
-              <th>Red</th>
-              <th>Blue</th>
-              <th>White</th>
-              <th>Bags</th>
-              <th>Total kg</th>
+              <th>${language.day}</th>
+              <th>${language.department}</th>
+              <th>${language.yellow}</th>
+              <th>${language.red}</th>
+              <th>${language.blue}</th>
+              <th>${language.white}</th>
+              <th>${language.bagCount}</th>
+              <th>${language.totalKg}</th>
             </tr>
           </thead>
           <tbody>
             ${recent.map(r => `
               <tr>
-                <td>${r.date}</td>
-                <td><strong>${r.ward}</strong></td>
+                <td>${safeText(formatWasteDate(r.date))}</td>
+                <td><strong>${safeText(translatedWard(r.ward))}</strong></td>
                 <td><span class="badge-y">${Number(r.yellow_kg||0).toFixed(3)}</span></td>
                 <td><span class="badge-r">${Number(r.red_kg||0).toFixed(3)}</span></td>
                 <td><span class="badge-b">${Number(r.blue_kg||0).toFixed(3)}</span></td>
@@ -669,39 +810,39 @@ async function submitEntry() {
   const msg       = document.getElementById('statusMsg');
 
   if (!date || !ward) {
-    msg.textContent = '⚠️ Please select a date and ward.';
+    msg.textContent = '⚠️ ' + pageText('choose');
     msg.className   = 'status-msg error';
     return;
   }
   if ((yellow_kg + red_kg + blue_kg + white_kg) <= 0) {
-    msg.textContent = '⚠️ Enter weight for at least one bag colour.';
+    msg.textContent = '⚠️ ' + pageText('weightError');
     msg.className   = 'status-msg error';
     return;
   }
 
   const btn = document.getElementById('submitBtn');
-  btn.disabled = true; btn.textContent = 'Saving…';
+  btn.disabled = true; btn.textContent = UI_TEXT[currentLanguage].saving;
   msg.textContent = ''; msg.className = 'status-msg';
 
   try {
     const currentUser  = auth.currentUser;
-    const submittedBy  = currentUser ? currentUser.email : 'unknown';
+    if (!currentUser) throw new Error(pageText('authError'));
+    const token = await currentUser.getIdToken();
     const total_weight_kg = parseFloat((yellow_kg + red_kg + blue_kg + white_kg).toFixed(3));
 
     const res = await fetch('/waste', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + token },
       body: JSON.stringify({
         date, ward,
         yellow_kg, red_kg, blue_kg, white_kg,
-        total_bags, total_weight_kg,
-        submittedBy
+        total_bags, total_weight_kg
       })
     });
     const data = await res.json();
     if (!res.ok) throw new Error(data.error);
 
-    msg.textContent = '✅ Entry saved successfully!';
+    msg.textContent = '✅ ' + pageText('saved');
     msg.className   = 'status-msg success';
 
     // Reset form
@@ -711,15 +852,15 @@ async function submitEntry() {
     document.getElementById('blueKg').value     = '';
     document.getElementById('whiteKg').value    = '';
     document.getElementById('totalBags').value  = '';
-    document.getElementById('totalPreview').textContent = '0.000 kg';
-    document.getElementById('dateInput').value  = new Date().toISOString().substring(0,10);
+    updateTotal();
+    document.getElementById('dateInput').value  = localDateString();
 
     await loadDashboard();
   } catch(e) {
-    msg.textContent = '❌ Error: ' + e.message;
+    msg.textContent = '❌ ' + (e.message || pageText('saveError'));
     msg.className   = 'status-msg error';
   } finally {
-    btn.disabled = false; btn.textContent = 'Submit Entry';
+    btn.disabled = false; btn.textContent = UI_TEXT[currentLanguage].submit;
   }
 }
 </script>
