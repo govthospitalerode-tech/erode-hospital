@@ -1,20 +1,20 @@
 :root {
-  --primary:     #5d796d;
-  --primary-dk:  #3d4b44;
-  --primary-lt:  #82968b;
-  --secondary:   #c5a15d;
-  --secondary-dk:#9a793e;
-  --secondary-lt:#ddc68f;
-  --teal:        #82958d;
+  --primary:     #f3f0e7;
+  --primary-dk:  #f3f0e7;
+  --primary-lt:  #fffdf8;
+  --secondary:   #f3f0e7;
+  --secondary-dk:#f3f0e7;
+  --secondary-lt:#fffdf8;
+  --teal:        #f3f0e7;
   --cream:       #f3f0e7;
   --white:       #faf8f2;
-  --navy-text:   #3d4b44;
-  --body-text:   #3d4843;
-  --muted:       #626e68;
+  --navy-text:   #111111;
+  --body-text:   #111111;
+  --muted:       #111111;
   --border:      #e2dbce;
-  --shadow-sm:   0 2px 8px rgba(61,75,68,0.06);
-  --shadow-md:   0 6px 20px rgba(61,75,68,0.09);
-  --shadow-lg:   0 14px 36px rgba(61,75,68,0.12);
+  --shadow-sm:   0 2px 8px rgba(17,17,17,0.04);
+  --shadow-md:   0 6px 20px rgba(17,17,17,0.06);
+  --shadow-lg:   0 14px 36px rgba(17,17,17,0.08);
   --radius-sm:   6px;
   --radius-md:   12px;
   --radius-lg:   18px;
@@ -521,3 +521,105 @@ h1, h2, h3, h4 {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .motion-ready [data-reveal] { opacity: 1; transform: none; }
 }
+
+/* Sitewide cream-and-white theme: black text only, with soft neutral surfaces. */
+html, body {
+  background: #f3f0e7 !important;
+  color: #111111 !important;
+}
+body, body * {
+  color: #111111 !important;
+}
+body *::placeholder { color: #111111 !important; opacity: 1; }
+
+.navbar, .nav-top, .nav-main, .mobile-menu, .footer,
+.page-hero, .hero, .hero-card, .carousel-placeholder,
+.section-navy, .stats-bar, .quick-links, .events-preview,
+.stories-strip, .achievement-highlight, .notice-bar,
+.intro-block, .emergency-box, .scope-intro, .stories-banner,
+.story-stat-box, .story-mini-header, .ev-card-header,
+.flip-back, .dept-modal-header, .carousel {
+  background: #f3f0e7 !important;
+  background-image: none !important;
+}
+
+.hero::before, .hero::after { display: none !important; }
+.carousel-overlay {
+  background: linear-gradient(to top, rgba(243,240,231,.96), rgba(243,240,231,.60) 60%, rgba(243,240,231,.28)) !important;
+}
+.carousel-btn, .carousel-dot, .waste-mandatory-tag,
+.filter-btn, .filter-pill, .story-tag, .tag-surgery,
+.tag-neurology, .tag-cancer, .tag-palliative, .tag-urology,
+.service-chip, .scope-section-icon, .service-dot,
+.dot-24hr, .dot-general, .dot-super, .dot-invest, .dot-allied,
+.dot-aux, .dot-nonscope {
+  background: #fffdf8 !important;
+  color: #111111 !important;
+  border-color: #e2dbce !important;
+}
+
+.btn, .btn-primary, .btn-teal, .nav-cta a, .lang-btn,
+.filter-btn.active, .filter-pill.active, .filter-pill:hover,
+.ql-card:hover, .ql-card.ql-waste, .ql-card.ql-waste:hover,
+.notice-label, .badge, .story-dept-badge, .service-chip,
+.flip-doctors, .flip-doctor-row, .dept-modal-close {
+  background: #fffdf8 !important;
+  color: #111111 !important;
+  border-color: #e2dbce !important;
+}
+
+.hero h1, .hero h1 em, .hero p, .hero-badge, .hero-card h3,
+.hero-stat-label, .hero-stat-val, .hero-stat-val em,
+.stat-box .num, .stat-box .num em, .stat-box .lbl,
+.carousel-caption p, .carousel-counter, .carousel-counter em,
+.scope-intro-text h2, .scope-intro-text p,
+.intro-block h2, .intro-block p, .intro-stat-val, .intro-stat-lbl,
+.emergency-box h3, .emergency-box p, .emergency-box .em-number,
+.banner-text h2, .banner-text p, .b-stat-val, .b-stat-lbl,
+.story-mini-title, .story-stat-box .ssb-val, .story-stat-box .ssb-lbl,
+.dept-back, .dept-back *, .dept-modal-header, .dept-modal-header * {
+  color: #111111 !important;
+}
+
+.story-img-wrap.img-fallback, .story-quote, .nonscope-note,
+.public-notice, .service-item.nonscope-item, .filter-bar,
+.notice-bar, .hero-badge, .waste-mandatory-bar,
+.scheme-icon-wrap, .story-img-wrap, .story-stat-box,
+.service-chip, .story-dept-badge, .m-badge {
+  background: #fffdf8 !important;
+  background-image: none !important;
+  border-color: #e2dbce !important;
+}
+
+.nav-links a:hover, .nav-links a.active,
+.mobile-menu a:hover, .lang-btn.active, .lang-btn:hover,
+.btn-primary:hover, .btn-teal:hover, .ql-card:hover,
+.service-item:hover, .dept-modal-close:hover {
+  background: #fffdf8 !important;
+  color: #111111 !important;
+}
+
+.card-accent, .flip-front::before, .dept-card-accent {
+  background: #e2dbce !important;
+}
+.carousel-dot.active { background:#111111 !important; }
+.spinner { background:transparent !important; border-top-color:#111111 !important; }
+
+.footer, .footer *, .footer-bottom { color: #111111 !important; }
+.hero-card, .card, .event-card, .story-card, .ach-card,
+.scheme-card, .service-item, .info-card, .chart-card,
+.table-card, .department-card, .flip-front, .dept-modal,
+.scope-card, .benefit-card, .milestone-card, .achievement-card {
+  background-color: #fffdf8 !important;
+  border-color: #e2dbce !important;
+}
+
+.badge-primary, .badge-secondary, .badge-teal, .badge-green,
+.scheme-who em, .event-beneficiaries, .ach-year, .ach-impact,
+.story-savings, .story-cost-saved .saved-val, .service-name,
+.service-name-sub, .dept-name, .dept-head, .dept-desc,
+.dept-badge, .flip-hint, .chart-card-header p,
+.page-hero-breadcrumb, .section-label, .section-sub,
+.loading-box { color: #111111 !important; }
+
+:focus-visible { outline-color: #111111 !important; }
